@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Dra. Andreia M. Leticio — Clínica Geral e Endocrinologia. Atendimento em Araraquara e Araraquara/SP e online para todo o Brasil." />
+  <meta name="description" content="Dra. Andreia M. Leticio — Clínica Geral e Endocrinologia. Atendimento presencial em Araraquara/SP e online para todo o Brasil." />
   <title>Dra. Andreia M. Leticio | Clínica Geral & Endocrinologia</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1021,6 +1021,32 @@
       .prevencao-destaque-inner { padding: 40px 0; }
     }
 
+    .stat-label sup a { color: var(--dourado-f); font-size: 0.7rem; }
+
+    .prevencao-refs {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(196,150,90,0.3);
+      font-size: 0.74rem;
+      color: var(--texto-s);
+      line-height: 1.6;
+    }
+
+    .refs-title {
+      font-family: 'Cinzel', serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--dourado);
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .prevencao-refs ol { padding-left: 18px; }
+    .prevencao-refs li { margin-bottom: 6px; }
+    .prevencao-refs a { color: var(--verde); word-break: break-all; }
+    .refs-note { margin-top: 10px; font-style: italic; }
+
     /* ── ANIMAÇÕES ── */
     .fade-in {
       opacity: 0;
@@ -1054,7 +1080,7 @@
           <li><a href="#como-funciona">Consulta</a></li>
           <li><a href="#prevencao">Prevenção</a></li>
           <li><a href="#contato">Contato</a></li>
-          <li><a href="https://wa.me/5516997085561?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="nav-cta">Agendar</a></li>
+          <li><a href="https://wa.me/5516993274321?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="nav-cta">Agendar</a></li>
         </ul>
 
         <button class="nav-toggle" id="navToggle" aria-label="Menu">
@@ -1088,7 +1114,7 @@
       </div>
 
       <div class="hero-actions">
-        <a href="https://wa.me/5516997085561?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." class="btn btn-gold" target="_blank" rel="noopener">
+        <a href="https://wa.me/5516993274321?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." class="btn btn-gold" target="_blank" rel="noopener">
           <i class="fa-brands fa-whatsapp"></i> Agendar Consulta
         </a>
         <a href="#sobre" class="btn btn-outline">Conheça meu trabalho</a>
@@ -1163,7 +1189,7 @@
           <span class="area-num">04</span>
           <h3 class="area-title">Reposição Hormonal</h3>
           <hr class="area-title-border" />
-          <p class="area-desc">Avaliação e acompanhamento da reposição hormonal feminina — climatério, menopausa e desequilíbrios hormonais — com base em evidências e respeito à sua individualidade.</p>
+          <p class="area-desc">Avaliação e acompanhamento da reposição hormonal feminina e masculina — climatério, menopausa, andropausa e desequilíbrios hormonais — com base em evidências e respeito à sua individualidade.</p>
         </div>
       </div>
     </div>
@@ -1175,7 +1201,7 @@
       <div class="como-header fade-in">
         <span class="label">Processo</span>
         <h2>Como Funciona a Consulta?</h2>
-        <p class="cormorant">Cada consulta é pensada para que você se sinta acolhida, compreendida e bem orientada.</p>
+        <p class="cormorant">Cada consulta é pensada para que você se sinta acolhido(a), compreendido(a) e bem orientado(a).</p>
       </div>
 
       <div class="como-grid">
@@ -1192,7 +1218,7 @@
         <div class="como-item fade-in">
           <div class="como-num">03</div>
           <h4 class="como-title">Plano de Cuidado</h4>
-          <p class="como-desc">Definimos juntas um plano de tratamento realista, sustentável e adequado à sua rotina.</p>
+          <p class="como-desc">Definimos juntos(as) um plano de tratamento realista, sustentável e adequado à sua rotina.</p>
         </div>
         <div class="como-item fade-in">
           <div class="como-num">04</div>
@@ -1202,7 +1228,7 @@
         <div class="como-item fade-in">
           <div class="como-num">05</div>
           <h4 class="como-title">Presencial ou Online</h4>
-          <p class="como-desc">Consultas presenciais em Araraquara e Araraquara ou por telemedicina para todo o Brasil.</p>
+          <p class="como-desc">Consultas presenciais em Araraquara/SP ou por telemedicina para todo o Brasil.</p>
         </div>
         <div class="como-item fade-in">
           <div class="como-num">06</div>
@@ -1258,19 +1284,28 @@
         <div class="prevencao-destaque-inner">
           <div class="prevencao-stats">
             <div class="stat-item">
-              <span class="stat-num">80%</span>
-              <span class="stat-label">das doenças crônicas poderiam ser prevenidas com hábitos saudáveis e acompanhamento médico regular</span>
+              <span class="stat-num">74%</span>
+              <span class="stat-label">das mortes no mundo em 2023 foram causadas por doenças crônicas não transmissíveis, como doenças do coração, diabetes e câncer <sup><a href="#ref1">[1]</a></sup></span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat-item">
-              <span class="stat-num">3×</span>
-              <span class="stat-label">mais eficaz é o tratamento quando a doença é identificada na fase inicial</span>
+              <span class="stat-num">42%</span>
+              <span class="stat-label">das mortes por doenças crônicas em 2012 foram prematuras e evitáveis, segundo a Organização Mundial da Saúde <sup><a href="#ref2">[2]</a></sup></span>
             </div>
             <div class="stat-divider"></div>
             <div class="stat-item">
-              <span class="stat-num">1×</span>
-              <span class="stat-label">ao ano de check-up com sua médica é suficiente para monitorar sua saúde de forma completa</span>
+              <span class="stat-num">32%</span>
+              <span class="stat-label">dos adultos com diabetes no Brasil ainda não sabem que têm a doença (estimativa 2024) <sup><a href="#ref3">[3]</a></sup></span>
             </div>
+          </div>
+          <div class="prevencao-refs" id="referencias">
+            <span class="refs-title">Referências</span>
+            <ol>
+              <li id="ref1">Organização Mundial da Saúde (OMS). <em>Noncommunicable diseases</em> (ficha informativa). <a href="https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases" target="_blank" rel="noopener">who.int/news-room/fact-sheets/detail/noncommunicable-diseases</a></li>
+              <li id="ref2">OMS. <em>Noncommunicable diseases prematurely take 16 million lives annually, WHO urges more action</em>, 19 jan. 2015. <a href="https://www.who.int/news/item/19-01-2015-noncommunicable-diseases-prematurely-take-16-million-lives-annually-who-urges-more-action" target="_blank" rel="noopener">who.int/news/item/19-01-2015-…</a></li>
+              <li id="ref3">International Diabetes Federation. <em>IDF Diabetes Atlas</em>, 11ª edição, 2025 — dados do Brasil (estimativas de 2024). <a href="https://diabetesatlas.org/data-by-location/country/brazil/" target="_blank" rel="noopener">diabetesatlas.org/data-by-location/country/brazil</a></li>
+            </ol>
+            <p class="refs-note">Conteúdo informativo. Não substitui a avaliação médica individual.</p>
           </div>
         </div>
       </div>
@@ -1285,7 +1320,7 @@
       <h2 class="fade-in">Alcance a sua melhor versão</h2>
       <p class="fade-in">Cuidar da sua saúde pode — e deve — ser um processo leve, seguro e individualizado.</p>
       <div class="cta-actions fade-in">
-        <a href="https://wa.me/5516997085561?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." class="btn btn-whatsapp" target="_blank" rel="noopener">
+        <a href="https://wa.me/5516993274321?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." class="btn btn-whatsapp" target="_blank" rel="noopener">
           <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
         </a>
         <a href="mailto:dra.andreiaml@gmail.com" class="btn btn-cta-outline">
@@ -1309,7 +1344,7 @@
               <div class="contato-item-icon"><i class="fa-brands fa-whatsapp"></i></div>
               <div>
                 <div class="ci-label">WhatsApp</div>
-                <div class="ci-value">(16) 99708-5561</div>
+                <div class="ci-value">(16) 99327-4321</div>
                 <div class="ci-sub">Resposta rápida</div>
               </div>
             </div>
@@ -1324,8 +1359,8 @@
               <div class="contato-item-icon"><i class="fa-solid fa-location-dot"></i></div>
               <div>
                 <div class="ci-label">Consultório</div>
-                <div class="ci-value">Av. XV de Novembro, 1193</div>
-                <div class="ci-sub">Carmo — Araraquara/SP</div>
+                <div class="ci-value">Av. Armando Corrêa de Siqueira, 1659</div>
+                <div class="ci-sub">Vila Harmonia — Araraquara/SP</div>
               </div>
             </div>
             <div class="contato-item">
@@ -1337,7 +1372,7 @@
             </div>
           </div>
 
-          <a href="https://wa.me/5516997085561?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." class="btn btn-whatsapp" target="_blank" rel="noopener">
+          <a href="https://wa.me/5516993274321?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." class="btn btn-whatsapp" target="_blank" rel="noopener">
             <i class="fa-brands fa-whatsapp"></i> Agendar pelo WhatsApp
           </a>
         </div>
@@ -1367,7 +1402,6 @@
               <select id="tipo" name="tipo">
                 <option value="">Selecione...</option>
                 <option value="presencial-araraquara">Presencial — Araraquara</option>
-                <option value="presencial-saocarlos">Presencial — Araraquara</option>
                 <option value="online">Online (telemedicina)</option>
               </select>
             </div>
@@ -1399,7 +1433,7 @@
           <p class="footer-slogan">"Cuidando de você hoje, transformando o seu amanhã."</p>
           <div class="footer-socials">
             <a href="#" class="social-btn" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://wa.me/5516997085561" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://wa.me/5516993274321" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
             <a href="mailto:dra.andreiaml@gmail.com" class="social-btn" aria-label="E-mail" title="E-mail"><i class="fa-solid fa-envelope"></i></a>
           </div>
         </div>
@@ -1417,9 +1451,9 @@
 
         <div>
           <div class="footer-col-title">Contato</div>
-          <div class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i><span>(16) 99708-5561</span></div>
+          <div class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i><span>(16) 99327-4321</span></div>
           <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><span>dra.andreiaml@gmail.com</span></div>
-          <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Av. XV de Novembro, 1193 — Carmo, Araraquara/SP</span></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Av. Armando Corrêa de Siqueira, 1659 — Vila Harmonia, Araraquara/SP</span></div>
           <div class="footer-contact-item"><i class="fa-solid fa-globe"></i><span>Online — Todo o Brasil</span></div>
         </div>
       </div>
@@ -1432,7 +1466,7 @@
   </footer>
 
   <!-- WhatsApp flutuante -->
-  <a href="https://wa.me/5516997085561?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+  <a href="https://wa.me/5516993274321?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
   </a>
 
