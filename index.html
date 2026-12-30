@@ -1377,12 +1377,12 @@
           </a>
         </div>
 
-        <!-- Formulário via Formspree — troque YOUR_FORM_ID pelo ID do formspree.io -->
+        <!-- Formulário: ao enviar, abre o WhatsApp com a mensagem pronta -->
         <div class="contato-form fade-in">
           <h3 class="form-title">Envie uma mensagem</h3>
-          <p class="form-sub">Prefere o e-mail? Preencha abaixo e retornaremos em breve.</p>
+          <p class="form-sub">Preencha abaixo e sua mensagem abrirá pronta no WhatsApp, é só tocar em enviar.</p>
 
-          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contactForm">
+          <form id="contactForm">
             <div class="form-row">
               <div class="form-group">
                 <label for="nome">Nome *</label>
@@ -1394,8 +1394,8 @@
               </div>
             </div>
             <div class="form-group">
-              <label for="email">E-mail *</label>
-              <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" />
             </div>
             <div class="form-group">
               <label for="tipo">Tipo de consulta</label>
@@ -1410,9 +1410,9 @@
               <textarea id="mensagem" name="mensagem" placeholder="Conte brevemente o motivo da consulta..." required></textarea>
             </div>
             <button type="submit" class="btn btn-dark btn-form">
-              <i class="fa-solid fa-paper-plane"></i> Enviar mensagem
+              <i class="fa-brands fa-whatsapp"></i> Enviar pelo WhatsApp
             </button>
-            <p class="form-note"><i class="fa-solid fa-lock"></i> Seus dados são tratados com total sigilo.</p>
+            <p class="form-note"><i class="fa-solid fa-lock"></i> Ao clicar, o WhatsApp abrirá com sua mensagem pronta. Seus dados não ficam armazenados neste site.</p>
           </form>
         </div>
       </div>
@@ -1511,10 +1511,19 @@
     // Feedback formulário
     const form = document.getElementById('contactForm');
     if (form) {
-      form.addEventListener('submit', function() {
-        const btn = form.querySelector('button[type="submit"]');
-        btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Enviando...';
-        btn.disabled = true;
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const v = id => (document.getElementById(id).value || '').trim();
+        const tipo = document.getElementById('tipo');
+        const tipoTxt = tipo.value ? tipo.options[tipo.selectedIndex].text : '';
+        let msg = 'Olá, Dra. Andreia! Meu nome é ' + v('nome') + '.';
+        if (v('telefone')) msg += '\nTelefone: ' + v('telefone');
+        if (v('email')) msg += '\nE-mail: ' + v('email');
+        if (tipoTxt) msg += '\nTipo de consulta: ' + tipoTxt;
+        msg += '\n\nMensagem: ' + v('mensagem');
+        const url = 'https://wa.me/5516993274321?text=' + encodeURIComponent(msg);
+        const w = window.open(url, '_blank', 'noopener');
+        if (!w) window.location.href = url;
       });
     }
   </script>
